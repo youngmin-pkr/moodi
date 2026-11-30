@@ -23,6 +23,10 @@
 - 기록 알림 시간은 설정값만 저장합니다. 실제 자동 푸시와 앱 잠금은 제공하지 않습니다.
 - App Store/Play Store 네이티브 앱이 아닌 반응형 웹앱입니다. 구름 캐릭터와 노을 그림은 참고 디자인을 바탕으로 SVG/CSS로 재현했습니다.
 
+## Expo 앱
+
+`mobile/` 폴더에 같은 웹앱을 Expo WebView로 감싼 프로젝트가 있습니다. Expo Go로 휴대폰에서 확인하는 방법은 `mobile/README.md`를 참고하세요.
+
 ## 소스 수정
 
 루트의 index.html, style.css, app.js를 수정한 후 dist/에 같은 파일을 복사합니다. dist/가 Sites 배포 대상입니다. 빌드 도구나 서버 의존성이 없습니다.

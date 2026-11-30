@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "MOODI",
+    "slug": "moodi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.moodi.diary",
+      "infoPlist": {
+        "NSCameraUsageDescription": "일기에 사진을 첨부하기 위해 카메라를 사용합니다.",
+        "NSPhotoLibraryUsageDescription": "일기에 사진을 첨부하기 위해 앨범에 접근합니다."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F3EAFB",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "package": "com.moodi.diary",
+      "permissions": [
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "backgroundColor": "#faf7ff"
+  }
+}
